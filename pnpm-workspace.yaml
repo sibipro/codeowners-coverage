@@ -1,7 +1,7 @@
 minimumReleaseAge: 20160
 minimumReleaseAgeExclude:
-  # Remove on or after 2026-10-29, once 6.29.1 clears the 14-day minimumReleaseAge.
-  - undici@6.29.1
+  # Remove on or after 2026-12-13, once 7.1.1 clears the 14-day minimumReleaseAge.
+  - cross-spawn@7.1.1
 overrides:
   js-yaml@<3.15.2: 3.15.2
   undici@<6.29.1: 6.29.1
